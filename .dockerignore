@@ -1,0 +1,21 @@
+# Dependencies
+node_modules
+
+# VCS
+.git
+.gitignore
+
+# Editor/OS
+.DS_Store
+.vscode
+
+# Build/output
+dist
+*.log
+*.tmp
+*.swp
+
+# Archives
+*.zip
+*.tar
+*.tar.gz

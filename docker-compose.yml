@@ -1,0 +1,13 @@
+version: "3.9"
+services:
+  etl:
+    build: .
+    env_file:
+      - .env
+    environment:
+      - AWS_REGION=${AWS_REGION}
+      - MONGODB_URI=${MONGODB_URI}
+      - S3_BUCKET=${S3_BUCKET}
+      - S3_PREFIX=${S3_PREFIX}
+      - CONCURRENCY=${CONCURRENCY}
+    command: ["node", "dist/src/etl/run.js"]
